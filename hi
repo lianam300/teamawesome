@@ -79,7 +79,7 @@ void loop() {
 
   // 4
   if (digitalRead(touchPin4) == LOW) {
-    servo4.write(90);
+    servo4.write(180);
   } else {
     servo4.write(0);
   }
